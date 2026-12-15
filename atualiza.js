@@ -902,13 +902,13 @@ function _AtualizaEquipamentos() {
 }
 
 function _AtualizaItens(tipo_item) {
-  var div_pai = Dom('div-equipamentos-' + tipo_item);
+  var div_pai = Dom('div-equipamentos-' + tipo_item.replaceAll("_", "-"));
   AjustaFilhos(div_pai, gPersonagem[tipo_item].length, function(indice_filho) {
-    var div_filho = CriaDiv(null, 'div-' + tipo_item);
+    var div_filho = CriaDiv(null, 'div-' + tipo_item.replaceAll("_", "-"));
     AdicionaItem(tipo_item, div_filho, div_pai);
   });
 
-  var div_filhos = DomsPorClasse('div-' + tipo_item);
+  var div_filhos = DomsPorClasse('div-' + tipo_item.replaceAll("_", "-"));
   for (var i = 0; i < gPersonagem[tipo_item].length; ++i) {
     var div_filho = div_filhos[i];
     _AtualizaItem(gPersonagem[tipo_item][i], div_filho, div_pai);
