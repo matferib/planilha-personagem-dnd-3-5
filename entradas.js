@@ -59,6 +59,8 @@ var gEntradas = {
   amuletos: [],
   braceletes: [],
   pocoes: [],
+  pergaminhos_arcanos: [],
+  pergaminhos_divinos: [],
   capas: [],
   chapeus: [],
   botas: [],
@@ -535,7 +537,7 @@ function LeEntradaArmaArmadura(div) {
 
 function _LeItens(tipo_item) {
   gEntradas[tipo_item] = [];
-  var dom = DomsPorClasse('div-' + tipo_item);
+  var dom = DomsPorClasse('div-' + tipo_item.replace("_", "-"));
   for (var i = 0; i < dom.length; ++i) {
     gEntradas[tipo_item].push(LeItem(dom[i]));
   }
