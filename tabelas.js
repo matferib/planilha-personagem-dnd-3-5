@@ -2961,6 +2961,8 @@ var tabelas_itens = {
   capas: { nome: 'Capas', tabela: tabelas_capas, maximo: 1 },
   chapeus: { nome: 'Chapéus', tabela: tabelas_chapeus, maximo: 1 },
   luvas: { nome: 'Luvas', tabela: tabelas_luvas, maximo: 1 },
+  pergaminhos_divinos: { nome: 'Pergaminhos Divinos', tabela: tabelas_pergaminhos_divinos, maximo: 0, },
+  pergaminhos_arcanos: { nome: 'Pergaminhos Arcanos', tabela: tabelas_pergaminhos_arcanos, maximo: 0, },
 };
 
 // Materiais especiais.
