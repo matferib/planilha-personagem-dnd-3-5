@@ -164,6 +164,8 @@ var gPersonagem = {
   bracaduras: [],
   capas: [],
   pocoes: [],
+  pergaminhos_divinos: [],
+  pergaminhos_arcanos: [],
   chapeus: [],
   luvas: [],
 
