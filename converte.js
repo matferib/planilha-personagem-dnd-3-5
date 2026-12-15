@@ -245,6 +245,7 @@ function ConverteArma(arma_entrada) {
     chave: arma_entrada.chave,
     material: arma_entrada.material,
     bonus: arma_entrada.bonus,
+    bonus_secundario: arma_entrada.bonus_secundario,
     obra_prima: arma_entrada.obra_prima
   };
   return arma_personagem;
