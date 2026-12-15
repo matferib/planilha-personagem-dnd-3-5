@@ -147,6 +147,22 @@ function CarregaTestes() {
   }, body);
 
   TemplateTeste({
+    nome: 'TestaEfeitoBotas',
+    Testa: function() {
+      gPersonagem.botas.push({chave: 'botas_elficas', em_uso: true});
+      _DependenciasEquipamentos();
+      _DependenciasPericias();
+      if (gPersonagem.pericias.lista.furtividade.bonus.Total() != 5) {
+        this.resultado = false;
+        this.detalhes = 'Esperava +5 de bonus de competencia, recebi: ' +
+            gPersonagem.pericias.lista.furtividade.bonus.Total();
+        return;
+      }
+      this.resultado = true;
+    },
+  }, body);
+
+  TemplateTeste({
     nome: 'TestaTamanho',
     Testa: function() {
       gEntradas.raca = 'invalido';
