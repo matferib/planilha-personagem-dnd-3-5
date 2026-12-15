@@ -286,7 +286,7 @@ var tabelas_classes = {
   mago: {
     nome: 'Mago', dados_vida: 4, pontos_pericia: 2, bba: bba_fraco,
     nivel_conjurador: { modificador: 1.0, },
-    talentos: ['usar_armas_simples' ],
+    talentos: ['usar_armas_simples', 'escrever_pergaminho' ],
     proficiencia_armas: [ 'clava', 'adaga', 'besta_pesada', 'besta_leve', 'bordao' ],
     especiais: {
       1: ['familiar'],
@@ -299,7 +299,7 @@ var tabelas_classes = {
   mago_necromante: {
     nome: 'Mago Necromante', dados_vida: 4, pontos_pericia: 2, bba: bba_fraco,
     nivel_conjurador: { modificador: 1.0, },
-    talentos: ['usar_armas_simples' ],
+    talentos: ['usar_armas_simples', 'escrever_pergaminho' ],
     proficiencia_armas: [ 'clava', 'adaga', 'besta_pesada', 'besta_leve', 'bordao' ],
     especiais: {
       1: ['familiar'],
@@ -308,7 +308,7 @@ var tabelas_classes = {
   mago_ilusionista: {
     nome: 'Mago Ilusionista', dados_vida: 4, pontos_pericia: 2, bba: bba_fraco,
     nivel_conjurador: { modificador: 1.0, },
-    talentos: ['usar_armas_simples' ],
+    talentos: ['usar_armas_simples', 'escrever_pergaminho' ],
     proficiencia_armas: [ 'clava', 'adaga', 'besta_pesada', 'besta_leve', 'bordao' ],
     especiais: {
       1: ['familiar'],
@@ -317,7 +317,7 @@ var tabelas_classes = {
   mago_encantador: {
     nome: 'Mago Encantador', dados_vida: 4, pontos_pericia: 2, bba: bba_fraco,
     nivel_conjurador: { modificador: 1.0, },
-    talentos: ['usar_armas_simples' ],
+    talentos: ['usar_armas_simples', 'escrever_pergaminho' ],
     proficiencia_armas: [ 'clava', 'adaga', 'besta_pesada', 'besta_leve', 'bordao' ],
     especiais: {
       1: ['familiar'],
