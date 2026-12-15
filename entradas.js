@@ -47,7 +47,7 @@ var gEntradas = {
   prata: 0,
   cobre: 0,
   // equipamentos.
-  // armas: [ { chave: 'desarmado', nome_gerado: 'desarmado', material: 'nenhum', obra_prima: false, bonus: 0} ],
+  // armas: [ { chave: 'desarmado', nome_gerado: 'desarmado', material: 'nenhum', obra_prima: false, bonus: 0, bonus_secundario: 0} ],
   armas: [],
   // Cada entrada eh do tipo: { em_uso, chave, material, obra_prima, bonus }
   armaduras: [],
@@ -61,6 +61,7 @@ var gEntradas = {
   pocoes: [],
   capas: [],
   chapeus: [],
+  botas: [],
   outros_equipamentos: '',
   // talentos. Cada chave possui { chave, complemento }, se houver.
   talentos: { gerais: [], guerreiro: [], mago: [], monge: [], ranger: [], outros: [] },
