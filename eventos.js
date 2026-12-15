@@ -325,7 +325,7 @@ function ClickAdicionarItem(tipo_item) {
 // @param checkbox que causou a mudanca (null em caso de remocao).
 function ClickUsarItem(tipo_item, checkbox) {
   if (checkbox.checked) {
-    if (tipo_item == 'pocoes') {
+    if (tipo_item == 'pocoes' || tipo_item == 'pergaminhos_arcanos' || tipo_item == 'pergaminhos_divinos') {
       AtualizaGeral();
       return
     }
