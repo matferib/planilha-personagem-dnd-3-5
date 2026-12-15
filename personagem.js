@@ -292,7 +292,8 @@ function IniciaPersonagem() {
     nome_gerado: 'desarmado',
     texto_nome: Traduz('desarmado'),
     obra_prima: false,
-    bonus: 0
+    bonus: 0,
+    bonus_secundario: 0,
   }));
 }
 
